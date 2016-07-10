@@ -1,6 +1,6 @@
 # libmpv
 
-Follow the docs for libmpv https://github.com/mpv-player/mpv-build#instructions-for-debian-and-ubuntu I'am using debian jessie for RPi
+Follow the docs for libmpv https://github.com/mpv-player/mpv-build#instructions-for-debian-and-ubuntu and makes sure youa re on latest  Debian Jessie for RPi.
 
 Add following options for ffmpeg and mpv
 
