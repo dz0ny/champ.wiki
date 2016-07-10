@@ -50,3 +50,16 @@ ExecStart=/usr/bin/champ -n RPi
 [Install]
 WantedBy=multi-user.target
 ```
+
+# Boot config for RPi
+
+Since render writing directly to hdmi driver you have to set resolution at boot time.
+
+```
+cat /boot/config.txt
+gpu_mem=192
+disable_overscan=1
+hdmi_group=2
+hdmi_mode=82
+hdmi_drive=2
+```
