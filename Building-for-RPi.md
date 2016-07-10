@@ -31,7 +31,7 @@ Additionally install ```libgles2-mesa-dev``` then run ```./build -j4``` and then
 
 # champ
 
-Setup your go toolchain, clone champ then in root run ```env GOPATH=$(pwd) make_rpi```
+Setup your go toolchain, clone champ then in root run ```env GOPATH=$(pwd) make rpi```
 
 Produced binaries will be in root of project
 
