@@ -26,3 +26,27 @@ cat mpv_options
 --disable-dvdread
 --disable-cdda
 ```
+
+Additionally install ```libgles2-mesa-dev``` then run ```./build -j4``` and then ```./install```
+
+# champ
+
+Setup your go toolchain, clone champ then in root run ```env GOPATH=$(pwd) make_rpi```
+
+Produced binaries will be in root of project
+
+# Systemd unit file for champ
+
+```
+cat /etc/systemd/system/champ.service
+
+[Unit]
+Description=Champ
+After=network.target remote-fs.target
+
+[Service]
+ExecStart=/usr/bin/champ -n RPi
+
+[Install]
+WantedBy=multi-user.target
+```
