@@ -27,7 +27,7 @@ cat mpv_options
 --disable-cdda
 ```
 
-Additionally install ```libgles2-mesa-dev libfribidi-dev dh-autoreconf libfontconfig1-dev libgnutls28-dev libmp3lame-dev libopus-dev libtheora-dev libvorbis-dev libx264-dev libvpx-dev``` then run ```./build -j4``` and then ```./install```
+Additionally install ```apt install libgles2-mesa-dev libfribidi-dev dh-autoreconf libfontconfig1-dev libgnutls28-dev libmp3lame-dev libopus-dev libtheora-dev libvorbis-dev libx264-dev libvpx-dev libegl1-mesa-dev  libguess-dev libuchardet-dev``` then run ```./build -j4``` and then ```./install```
 
 # champ
 
