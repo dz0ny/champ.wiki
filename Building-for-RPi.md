@@ -5,29 +5,56 @@ Follow the docs for libmpv https://github.com/mpv-player/mpv-build#instructions-
 Add following options for ffmpeg and mpv
 
 ```
-cat ffmpeg_options
---enable-libx264
---enable-libmp3lame
---enable-nonfree
+$ cat ffmpeg_options
+--disable-debug
+--disable-doc
 --disable-encoders
---disable-muxers
+--disable-ffmpeg
+--disable-ffplay
+--disable-ffprobe
+--disable-ffserver
 --disable-indevs
+--disable-muxers
+--enable-gnutls
+--enable-gpl
+--enable-libfreetype
+--enable-libmp3lame
+--enable-libopus
+--enable-libtheora
+--enable-libvorbis
+--enable-libvpx
+--enable-libx264
 --enable-mmal
-
-cat mpv_options
---enable-libmpv-shared
---enable-rpi
---prefix=/usr
---disable-tv
---disable-dvbin
---disable-vaapi
---disable-vdpau
---disable-libbluray
---disable-dvdread
---disable-cdda
+--enable-nonfree
 ```
 
-Additionally install ```apt install libgles2-mesa-dev libfribidi-dev dh-autoreconf libfontconfig1-dev libgnutls28-dev libmp3lame-dev libopus-dev libtheora-dev libvorbis-dev libx264-dev libvpx-dev libegl1-mesa-dev  libguess-dev libuchardet-dev libsmbclient-dev libfribidi-dev checkinstall libfontconfig1-dev libgl1-mesa-dev libgles2-mesa-dev libpulse-dev libjpeg-dev``` then run ```./build -j4``` and then ```./install```
+```
+$ cat mpv_options
+
+--disable-cdda
+--disable-cplayer
+--disable-debug-build
+--disable-dvbin
+--disable-dvdread
+--disable-html-build
+--disable-jack
+--disable-lcms2
+--disable-libbluray
+--disable-lua
+--disable-manpage-build
+--disable-pdf-build
+--disable-rubberband
+--disable-tv
+--disable-vaapi
+--disable-vapoursynth
+--disable-vdpau
+--disable-wayland
+--disable-x11
+--enable-libmpv-shared
+--enable-rpi
+```
+
+Additionally install ```apt install libgles2-mesa-dev libfribidi-dev dh-autoreconf libfontconfig1-dev libgnutls28-dev libmp3lame-dev libopus-dev libtheora-dev libvorbis-dev libx264-dev libvpx-dev libegl1-mesa-dev  libguess-dev libuchardet-dev libsmbclient-dev checkinstall libfontconfig1-dev libgl1-mesa-dev libgles2-mesa-dev libpulse-dev libjpeg-dev libasound2``` then run ```./build -j4``` and then ```./install```
 
 # champ
 
