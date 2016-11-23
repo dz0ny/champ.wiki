@@ -6,6 +6,7 @@ Add following options for ffmpeg and mpv
 
 ```
 $ cat ffmpeg_options
+
 --disable-debug
 --disable-doc
 --disable-encoders
